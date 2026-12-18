@@ -32,7 +32,7 @@ Wave total: $7968.00. Remaining 24 leads stay in source inventory pending triage
 
 ## Financial ledger
 
-Confirmed funded: not yet verified. Submitted: 0. Accepted: 0. Received: $0 recorded.
+Confirmed funded: not yet verified. Submitted: 1 ($10 requested). Accepted: 0. Approved: $0 recorded. Received: $0 recorded.
 
 ## Parallel workflow
 
@@ -108,3 +108,9 @@ User verified generated Python lines 654–657 strip quotes then unconditionally
 
 ### HIVE-002 — SUBMITTED (2026-12-18)
 Public report https://github.com/bad-antics/lateralus-lang/issues/2342 submitted by kaibuzz0 via Termux gh CLI after connector issue creation returned 403. Public issue verified, Backlog, unassigned. Report includes AI disclosure, shim limitations and tested candidate correction. Requested $10; acceptance and payment pending; received $0. No upstream PR.
+
+## HIVE-003 — serialization investigation (2026-12-18)
+
+HIVE-002 #2342 remains open, unassigned, zero comments. Official BOUNTIES.md limits one bounty per person per quarter; micro-bounty exemption not established. Hold further reward requests pending clarification.
+
+Retrieved upstream stdlib/ini.ltl blob 23380322f9f4cf8dc592abfbe360a52bb9467d30. Serializer emits str(val) without quoting; parser trims values and recognizes lowercase Boolean/null spellings. Candidate independent defect: surrounding whitespace lost on ordinary string round-trip. Host Python source-equivalent model (not actual Lateralus runtime) exercised seven cases: True, False, None, ' hello ', '00123', 'a=b', empty string. Original model lost types for first three and whitespace for fourth; candidate canonical lowercase Boolean/null formatting and quoting whitespace-bearing ordinary strings preserved all seven. Actual transpilation and native tests pending; no confirmed new defect or submission. Searches for ini serialization, ini roundtrip, ini to_string returned no exact match; related #258, #947, #261 found. Duplicate screening not exhaustive. Next: execute minimal whitespace round-trip in existing Termux environment; verify contract and eligibility. No HIVE OS changes or new reward request.
