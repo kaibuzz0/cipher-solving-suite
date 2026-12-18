@@ -105,3 +105,6 @@ HIVE-001 duplicate: https://github.com/bad-antics/lateralus-lang/issues/1417. Ad
 
 ### HIVE-002 candidate correction
 User verified generated Python lines 654–657 strip quotes then unconditionally coerce. Temporary Lateralus patch stores quoted value directly and continues; transpilation succeeded and output True, true, null, True, False matched all five expected observations using same compatibility shim. Original source unchanged. Intended semantics and eligibility pending; $0 earned.
+
+### HIVE-002 — SUBMITTED (2026-12-18)
+Public report https://github.com/bad-antics/lateralus-lang/issues/2342 submitted by kaibuzz0 via Termux gh CLI after connector issue creation returned 403. Public issue verified, Backlog, unassigned. Report includes AI disclosure, shim limitations and tested candidate correction. Requested $10; acceptance and payment pending; received $0. No upstream PR.
