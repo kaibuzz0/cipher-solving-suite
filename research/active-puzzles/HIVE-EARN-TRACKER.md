@@ -93,3 +93,6 @@ HIVE commit 67a3a32f4d275b7085d1eaa478859c50c8a9de0f: tools/lights_out.py. Local
 ## Regression execution — 2026-12-18
 
 HIVE regression suite commit 6b872672d4ea296cb08b2334c29e680ee002684e. Retrieved both source files via GitHub connector; direct raw download failed DNS, so reconstructed files locally and ran python test_lights_out.py. Two unittest methods passed, covering 602 exhaustive boards and 12 seeded larger boards (614 total). Wall time 0.040s. Observed solve ranges ms: 4x4 0.093–0.190; 5x5 0.156–0.222; 8x8 0.798–0.873; 10x10 1.806–1.984. Host timings, not Android. No competition submission or payment.
+
+## Original-source discovery — 2026-12-18
+Lateralus official https://github.com/bad-antics/lateralus-lang/blob/HEAD/BOUNTIES.md lists nine tasks totaling $2650 and recurring $10/$25 micro-bounties; one bounty per person per quarter, signed-off original MIT work, claim issue before starting, payment within 14 days of merge, sponsor revenue funding claimed (not escrow verified). AI policy unspecified. Four advertised leads #2073/#2074/#2075/#2089 are existing third-party claims, not unclaimed tasks. NOFX #1575 is also a third-party proposal awaiting approval. Tenstorrent leads not verified. Avoid broker mirrors and duplicate totals. Investigate benchmark-ingest $250 and micro-bounties; no claim or payment.
