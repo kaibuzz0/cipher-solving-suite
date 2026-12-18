@@ -37,7 +37,8 @@ diff --git a/SKILL.md b/SKILL.md
  agent = Agent(
      agent_name="ReadOnly",
      max_loops="auto",
-     selected_tools=["create_plan", "think", "read_file", "grep", "complete_task"],
+-    selected_tools=["create_plan", "think", "read_file", "grep", "complete_task"],
++    selected_tools=["create_plan", "read_file", "grep", "complete_task"],
  )
  ```
  
