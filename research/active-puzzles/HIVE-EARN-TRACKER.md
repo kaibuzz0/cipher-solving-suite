@@ -1,0 +1,50 @@
+# HIVE Earn execution tracker
+
+Updated: 2026-12-18
+
+Source inventory: [41 bounty leads](bounty-snapshot-2026-12-17.json), advertised total $27,143. This is not confirmed funding or income.
+
+HIVE OS development: https://github.com/kaibuzz0/TERMUX-RED-TEAM-OPERATING-SYSTEM-/tree/nexus-v3
+
+## Current execution queue
+
+| Order | Assignment | Advertised USD | Status |
+|---:|---|---:|---|
+| 1 | Enable JavaScript inputs | 18.00 | Next: verify official issue |
+| 2 | Organization/repository configuration | 37.50 | Queued; unverified |
+| 3 | Database type safety | 37.50 | Queued; unverified |
+| 4 | Reminder on PR reopening | 75.00 | Queued; unverified |
+| 5 | Multiple Matchmaking Comments | 75.00 | Queued; unverified |
+| 6 | Bundle Performance Split | 150.00 | Queued; unverified |
+| 7 | Retry and Token Limits | 225.00 | Queued; unverified |
+| 8 | New Proposal Router | 300.00 | Queued; unverified |
+| 9 | Event Handlers and Hybrid Plugins | 300.00 | Queued; unverified |
+| 10 | Review Incentive Calculations | 450.00 | Queued; unverified |
+| 11 | Specialized Prompts | 600.00 | Queued; unverified |
+| 12 | Command-plan | 600.00 | Queued; unverified |
+| 13 | Differential Reward Distribution | 600.00 | Queued; unverified |
+| 14 | Unified Authentication | 600.00 | Queued; unverified |
+| 15 | Nomic Embeddings Model | 900.00 | Queued; unverified |
+| 16 | GitHub Decoupling | 1200.00 | Queued; unverified |
+| 17 | Sprint Management Dashboard | 1800.00 | Queued; unverified |
+
+Wave total: $7968.00. Remaining 24 leads stay in source inventory pending triage.
+
+## Financial ledger
+
+Confirmed funded: not yet verified. Submitted: 0. Accepted: 0. Received: $0 recorded.
+
+## Parallel workflow
+
+Cipher Solving Suite is the source of truth for opportunity intake, official issue URLs, funding/eligibility evidence, assignment status, reproduction, test results, submission URLs, acceptance and actual payment. HIVE OS is the execution environment; add reusable capabilities only when a real assignment requires them. Record HIVE commit references against the corresponding bounty. Keep upstream proprietary or sensitive material out of public tracking files.
+
+Status progression: unverified → eligible → claimed (if required) → reproducing → implementing → tested → submitted → accepted → paid. Also record blocked, rejected, duplicate, or closed with reason. Verify maintainer terms and AI assistance policy before starting. No automated claims or submissions without checking rules. Never count advertised rewards as earnings.
+
+## Work log
+
+- 2026-12-17: Captured 41 leads and security program listings; arithmetic total verified.
+- 2026-12-18: Prioritized 17 leads by estimated complexity. First target: JavaScript inputs in JSX lint recipe ($18). Official issue, funding and participation rules pending verification. No implementation or submission yet.
+
+## Per-assignment record
+
+Record date, official issue URL, reward/currency, eligibility evidence, claim/assignment, reproduction, code branch and commit, test command/results, PR URL, HIVE capability and commit, blockers, next action, accepted amount and payment evidence (redacted). Update after every substantive work session.
