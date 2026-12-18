@@ -89,3 +89,7 @@ Official https://make.fun/bounty/desk-spec-rego-20261211 reports $250 USDC Solan
 ## Solver implementation — 2026-12-18
 
 HIVE commit 67a3a32f4d275b7085d1eaa478859c50c8a9de0f: tools/lights_out.py. Local Python exhaustive oracle verified 602 boards across 1x1, 1x3, 2x2, 2x3, 3x3; solvability, minimum press count and actual solution checked. Official competition page inaccessible; no entry, benchmark ranking or payment. Nullspace enumeration exponential in nullity; larger boards not validated. Standard rectangular orthogonal toggle rules assumed.
+
+## Regression execution — 2026-12-18
+
+HIVE regression suite commit 6b872672d4ea296cb08b2334c29e680ee002684e. Retrieved both source files via GitHub connector; direct raw download failed DNS, so reconstructed files locally and ran python test_lights_out.py. Two unittest methods passed, covering 602 exhaustive boards and 12 seeded larger boards (614 total). Wall time 0.040s. Observed solve ranges ms: 4x4 0.093–0.190; 5x5 0.156–0.222; 8x8 0.798–0.873; 10x10 1.806–1.984. Host timings, not Android. No competition submission or payment.
