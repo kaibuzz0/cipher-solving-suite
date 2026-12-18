@@ -120,3 +120,6 @@ User supplied actual transpilation and execution output at source revision 8d5d3
 
 ### HIVE-003 — Candidate correction runtime verification
 User supplied successful Termux transpilation of hive003_fixed.ltl and execution of hive003_fixed.py with experimental compatibility bindings. Serializer now emits boolean = true, nullval = nil, space = " hello ". All three preservation comparisons returned True (baseline 0/3, candidate 3/3). Expanded regression and cross-backend tests pending; numeric equality and quoted-string edge cases remain limitations. No upstream changes, new claim or payment.
+
+### HIVE-003 — Expanded regression evidence
+User executed both transpiled variants on Termux: baseline 4/18, candidate 12/18 equality comparisons passed; no previously passing equality case failed. Six targeted Boolean/null/whitespace cases improved; six reserved literal strings remain failing (overlap HIVE-002). Integer zero/one apparent passes are potentially false positives because Python bool compares equal to int. Strict type verification pending; do not count integer preservation as confirmed. Compatibility shims remain in use. No new submission or payment.
