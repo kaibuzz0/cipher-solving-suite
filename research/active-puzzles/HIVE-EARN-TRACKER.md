@@ -102,3 +102,6 @@ User reproduced NameError: name 'split' is not defined on Termux with installed 
 
 ### HIVE-001 follow-up / HIVE-002
 HIVE-001 duplicate: https://github.com/bad-antics/lateralus-lang/issues/1417. Additional bare starts_with and substr NameErrors reproduced. HIVE-002: user transpiled temporary INI module with prefixed string helpers and injected Python substr/index_of/keys/values compatibility functions. Input a=true, b="true", c="null" produced True, True, None, False, True (last two are b equality with string and bool). Quoted type coercion reproduced under compatibility shim; intended contract and unmodified supported runtime still require verification. No submission or earnings.
+
+### HIVE-002 candidate correction
+User verified generated Python lines 654–657 strip quotes then unconditionally coerce. Temporary Lateralus patch stores quoted value directly and continues; transpilation succeeded and output True, true, null, True, False matched all five expected observations using same compatibility shim. Original source unchanged. Intended semantics and eligibility pending; $0 earned.
