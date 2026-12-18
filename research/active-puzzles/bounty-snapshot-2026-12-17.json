@@ -1,0 +1,478 @@
+{
+  "source": "User supplied daily bounty listing",
+  "sourceUpdatedAt": "2026-12-17T21:19:00Z",
+  "reportedTotalUsd": 27143,
+  "reportedCount": 41,
+  "reportedUnclaimed": 22,
+  "reportedVerifiedPayers": 31,
+  "reportedNew": 0,
+  "reportedSources": {
+    "DevPool": 33,
+    "Title": 4,
+    "Superteam": 3,
+    "Label": 1
+  },
+  "reportedPayment": {
+    "cryptoWallet": 36,
+    "askMaintainer": 5
+  },
+  "notice": "Historical snapshot, not verified current availability, eligibility, authorization or payment. Zero reported attempts does not prove no competition. Blank PR counts transcribed as zero for GitHub rows; competition submissions are not attempts. Titles abbreviated. Verify official issue and maintainer terms before work.",
+  "items": [
+    {
+      "advertisedUsd": 3000,
+      "repo": "commaai/opendbc",
+      "title": "BYD port",
+      "language": "Python",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 2000,
+      "repo": "Spectral-Finance/lux",
+      "title": "YouTube Analytics and Growth Engine",
+      "language": "Elixir",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 4,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 50,
+      "repo": "eliza-research/thenetwork",
+      "title": "RentAHuman non-positive bounty amount",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 2,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 200,
+      "repo": "BasedHardware/omi",
+      "title": "iq-rating access control report",
+      "language": "Python",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 1000,
+      "repo": "Superteam Vietnam",
+      "title": "Build Station Winter Challenge Race Updates",
+      "language": "",
+      "reportedTriesOrSubmissions": 110,
+      "reportedPRs": null,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity-os-marketplace/text-vector-embeddings",
+      "title": "Formal Deduplication",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 300,
+      "repo": "OrcaSlicer/OrcaSlicer",
+      "title": "Global non-interference travel option",
+      "language": "C++",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 5,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity/stake.ubq.fi",
+      "title": "Dismiss reverted-receipt toasts",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 3,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 18,
+      "repo": "ubiquity/ts-template",
+      "title": "Enable JavaScript inputs in JSX lint recipe",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 150,
+      "repo": "ubiquity/uusd.ubq.fi",
+      "title": "Preserve token selector holdings and amount labels",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 3,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity/ubq.fi-router",
+      "title": "Honor no-transform and strip modern digest headers",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 2,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity/.github",
+      "title": "Preserve explicit repository choice and title edits",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity-os-marketplace/daemon-disqualifier",
+      "title": "Reminder on PR reopening without assignee",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity/uusd.ubq.fi",
+      "title": "CoWSwap Integration Improvements",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 1800,
+      "repo": "ubiquity-os/.github",
+      "title": "Sprint Management Dashboard",
+      "language": "",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 450,
+      "repo": "ubiquity-os/.github",
+      "title": "Plugin health monitor",
+      "language": "",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 2,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 600,
+      "repo": "ubiquity-os/plugins-wishlist",
+      "title": "command-plan",
+      "language": "",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 300,
+      "repo": "ubiquity/stake.ubq.fi",
+      "title": "Error Handling and Status Toasts",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 150,
+      "repo": "ubiquity/stake.ubq.fi",
+      "title": "Bundle Performance Split",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 450,
+      "repo": "ubiquity-os/plugins-wishlist",
+      "title": "Automatically set a Time label",
+      "language": "",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 37.5,
+      "repo": "ubiquity/pay.ubq.fi",
+      "title": "Update database types and improve type safety",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 150,
+      "repo": "ubiquity-os/command-demo",
+      "title": "Nudge to claim DEMO currency",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 900,
+      "repo": "devpool-directory/devpool-directory-tasks",
+      "title": "DevPool Directory Matchmaking UI",
+      "language": "",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 900,
+      "repo": "ubiquity-os-marketplace/text-vector-embeddings",
+      "title": "Nomic Embeddings Model for +10% Accuracy",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 400,
+      "repo": "ubiquity/arbitrage-bot",
+      "title": "Multi Chain Arbitrage",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 1200,
+      "repo": "ubiquity/ubiquity-dollar",
+      "title": "Integrate Liquity V1 Stability Pool",
+      "language": "Solidity",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 1200,
+      "repo": "ubiquity-os-marketplace/text-conversation-rewards",
+      "title": "GitHub Decoupling",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 600,
+      "repo": "ubiquity-os-marketplace/text-conversation-rewards",
+      "title": "Specialized Prompts",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 225,
+      "repo": "ubiquity-os-marketplace/text-conversation-rewards",
+      "title": "Retry and token limits",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 75,
+      "repo": "ubiquity-os-marketplace/text-vector-embeddings",
+      "title": "Multiple Matchmaking Comments",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 300,
+      "repo": "ubiquity-os/ubiquity-os-plugin-installer",
+      "title": "Premade configs for partners",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 600,
+      "repo": "ubiquity-os-marketplace/text-conversation-rewards",
+      "title": "Differential Reward Distribution for Reopened Issues",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 300,
+      "repo": "ubiquity-os/ubiquity-os-kernel",
+      "title": "Callbacks event handlers and hybrid plugins",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 600,
+      "repo": "ubiquity/.github",
+      "title": "Unified Authentication",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 300,
+      "repo": "ubiquity/.github",
+      "title": "New Proposal Router",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 50,
+      "repo": "ondecentral/Lucia-SDK-Experimental",
+      "title": "Test ubiquity-os",
+      "language": "JavaScript",
+      "reportedTriesOrSubmissions": 1,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 450,
+      "repo": "ubiquity-os-marketplace/text-conversation-rewards",
+      "title": "Review Incentive Double Check Calculations",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 2400,
+      "repo": "ubiquity/ubiquity-dollar",
+      "title": "Add UUSD and UBQ tokens to popular services",
+      "language": "Solidity",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 1,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 37.5,
+      "repo": "ubiquity-os/ubiquity-os-plugin-installer",
+      "title": "Set organization/repository names in configs",
+      "language": "TypeScript",
+      "reportedTriesOrSubmissions": 0,
+      "reportedPRs": 0,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 5000,
+      "repo": "MultiHopper",
+      "title": "Build and Route Challenge",
+      "language": "",
+      "reportedTriesOrSubmissions": 108,
+      "reportedPRs": null,
+      "status": "unverified-lead"
+    },
+    {
+      "advertisedUsd": 500,
+      "repo": "OOBE Protocol",
+      "title": "Autonomous Capital Agent on Solana",
+      "language": "",
+      "reportedTriesOrSubmissions": 48,
+      "reportedPRs": null,
+      "status": "unverified-lead"
+    }
+  ],
+  "auditContests": [
+    {
+      "name": "Polyester",
+      "poolUsd": 25000
+    },
+    {
+      "name": "Intmax V3",
+      "poolUsd": 21000
+    }
+  ],
+  "securityPrograms": [
+    {
+      "name": "Sky",
+      "maxUsd": 10000000,
+      "kyc": "no"
+    },
+    {
+      "name": "USDT0",
+      "maxUsd": 6000000,
+      "kyc": "yes"
+    },
+    {
+      "name": "GMX",
+      "maxUsd": 5000000,
+      "kyc": "no"
+    },
+    {
+      "name": "Spark",
+      "maxUsd": 5000000,
+      "kyc": "no"
+    },
+    {
+      "name": "Stargate",
+      "maxUsd": 3500000,
+      "kyc": "yes"
+    },
+    {
+      "name": "LayerZero",
+      "maxUsd": 3500000,
+      "kyc": "yes"
+    },
+    {
+      "name": "Olympus",
+      "maxUsd": 3333333,
+      "kyc": "no"
+    },
+    {
+      "name": "Chainlink",
+      "maxUsd": 3000000,
+      "kyc": "yes"
+    },
+    {
+      "name": "Ethena",
+      "maxUsd": 3000000,
+      "kyc": "yes"
+    },
+    {
+      "name": "Hyperlane",
+      "maxUsd": 2500000,
+      "kyc": "yes"
+    },
+    {
+      "name": "Optimism",
+      "maxUsd": 2000042,
+      "kyc": "yes"
+    },
+    {
+      "name": "Lido",
+      "maxUsd": 2000000,
+      "kyc": "no"
+    },
+    {
+      "name": "Arbitrum",
+      "maxUsd": 2000000,
+      "kyc": "yes"
+    },
+    {
+      "name": "Rhino.fi",
+      "maxUsd": 2000000,
+      "kyc": "no"
+    },
+    {
+      "name": "Lido Lend",
+      "maxUsd": 2000000,
+      "kyc": "no"
+    }
+  ]
+}
