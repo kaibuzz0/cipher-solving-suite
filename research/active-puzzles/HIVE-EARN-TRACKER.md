@@ -96,3 +96,6 @@ HIVE regression suite commit 6b872672d4ea296cb08b2334c29e680ee002684e. Retrieved
 
 ## Original-source discovery — 2026-12-18
 Lateralus official https://github.com/bad-antics/lateralus-lang/blob/HEAD/BOUNTIES.md lists nine tasks totaling $2650 and recurring $10/$25 micro-bounties; one bounty per person per quarter, signed-off original MIT work, claim issue before starting, payment within 14 days of merge, sponsor revenue funding claimed (not escrow verified). AI policy unspecified. Four advertised leads #2073/#2074/#2075/#2089 are existing third-party claims, not unclaimed tasks. NOFX #1575 is also a third-party proposal awaiting approval. Tenstorrent leads not verified. Avoid broker mirrors and duplicate totals. Investigate benchmark-ingest $250 and micro-bounties; no claim or payment.
+
+## HIVE-001 — Lateralus runtime investigation
+User reproduced NameError: name 'split' is not defined on Termux with installed lateralus-lang 3.2.0, source checkout 8d5d390eedb163dba425e19f5b0679bf7f2b60e7. Both copied stdlib/ini.ltl parse and standalone `fn main() { let parts = split("alpha,beta", ",") print(parts) }` failed in generated Python. Builtin contract, current source version and duplicate status require verification. $10 advertised micro-bounty, not claimed or earned.
