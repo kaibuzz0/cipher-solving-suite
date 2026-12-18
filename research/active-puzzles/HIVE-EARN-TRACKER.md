@@ -117,3 +117,6 @@ Retrieved upstream stdlib/ini.ltl blob 23380322f9f4cf8dc592abfbe360a52bb9467d30.
 
 ### HIVE-003 — Termux reproduction
 User supplied actual transpilation and execution output at source revision 8d5d390eedb163dba425e19f5b0679bf7f2b60e7. Serialized boolean = True, nullval = None, space =  hello; all three preservation comparisons returned False. Existing experimental compatibility bindings used. Candidate serializer correction and actual regression tests pending. No new submission or reward requested; quarterly eligibility unresolved. Evidence supplied by user, not independently executed by agent.
+
+### HIVE-003 — Candidate correction runtime verification
+User supplied successful Termux transpilation of hive003_fixed.ltl and execution of hive003_fixed.py with experimental compatibility bindings. Serializer now emits boolean = true, nullval = nil, space = " hello ". All three preservation comparisons returned True (baseline 0/3, candidate 3/3). Expanded regression and cross-backend tests pending; numeric equality and quoted-string edge cases remain limitations. No upstream changes, new claim or payment.
