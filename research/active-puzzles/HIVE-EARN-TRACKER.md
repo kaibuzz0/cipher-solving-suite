@@ -57,3 +57,12 @@ Record date, official issue URL, reward/currency, eligibility evidence, claim/as
 - [text-conversation-rewards #340](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/340), $600: open, 76 comments; eligibility unverified.
 
 Deprioritize restricted Ubiquity leads; verify non-Ubiquity opportunities next. No claims, submissions or payments.
+
+## Non-Ubiquity audit — 2026-12-18
+
+- [RentAHuman #3188](https://github.com/eliza-research/thenetwork/issues/3188), $50: open but three linked PRs #3189, #9641, #19075 closed; merge/payment not verified. Hold pending remaining scope and funding confirmation.
+- [OrcaSlicer #17866](https://github.com/OrcaSlicer/OrcaSlicer/issues/17866), $300: sponsor gdahlm confirms personal funding and accepted PR criterion in issue discussion. Maintainer warns against duplicate implementations. Hold pending distinct approved scope.
+- [Lux #72](https://github.com/Spectral-Finance/lux/issues/72), $2,000: existing submissions #549 and #1046 reported; assignment process #104 referenced. Hold pending official assignment and funding.
+- [opendbc #2017](https://github.com/commaai/opendbc/issues/2017), $3,000: requires harness design and high-quality lateral port; active vehicle-backed work #3880 reported. Hold due to hardware/validation requirements and competition.
+
+Next: investigate fresh, explicitly external-contributor-friendly funded work. No claims, upstream changes or payments.
