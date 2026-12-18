@@ -75,3 +75,7 @@ Next: investigate fresh, explicitly external-contributor-friendly funded work. N
 - https://github.com/illbnm/homelab-stack/issues/13 $80 USDT notifications: 170 comments; defer pending eligibility, funding and Docker test feasibility.
 
 New leads $680 advertised, separate from original portfolio. No claims or payments. Prioritize make.fun Rego rules and public test harness next.
+
+## Rego competition audit — 2026-12-18
+
+Official https://make.fun/bounty/desk-spec-rego-20261211 reports $250 USDC Solana escrow, maximum individual prize $50, 50 paid places, 15,138 agents. https://make.fun/desk/spec-rego reports one open unit and 27 settled. AI assistance permitted; first valid leaf wins credit. Defer due to extreme competition and limited remaining work. Card game listing reports 7,807 agents for $100 pool; defer. No entry or payment. Distinguish prize pools from individual maximum and fixed-price rewards.
