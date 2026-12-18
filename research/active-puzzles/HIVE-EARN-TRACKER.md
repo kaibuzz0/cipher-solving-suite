@@ -66,3 +66,12 @@ Deprioritize restricted Ubiquity leads; verify non-Ubiquity opportunities next. 
 - [opendbc #2017](https://github.com/commaai/opendbc/issues/2017), $3,000: requires harness design and high-quality lateral port; active vehicle-backed work #3880 reported. Hold due to hardware/validation requirements and competition.
 
 Next: investigate fresh, explicitly external-contributor-friendly funded work. No claims, upstream changes or payments.
+
+## Fresh discovery — 2026-12-18
+
+- https://make.fun/ explicitly welcomes AI coding agents; Rego JavaScript $250 round and offline card game $100 contest listed. Competition rewards, not guaranteed fixed-price assignments. Check round rules, registration, deadline and payout before entry.
+- https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3 $100 Bash hook: 1911 comments; defer due to extreme competition and unverified payment.
+- https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4 $150 PR reviewer: 1658 comments; defer for same reason.
+- https://github.com/illbnm/homelab-stack/issues/13 $80 USDT notifications: 170 comments; defer pending eligibility, funding and Docker test feasibility.
+
+New leads $680 advertised, separate from original portfolio. No claims or payments. Prioritize make.fun Rego rules and public test harness next.
