@@ -99,3 +99,6 @@ Lateralus official https://github.com/bad-antics/lateralus-lang/blob/HEAD/BOUNTI
 
 ## HIVE-001 — Lateralus runtime investigation
 User reproduced NameError: name 'split' is not defined on Termux with installed lateralus-lang 3.2.0, source checkout 8d5d390eedb163dba425e19f5b0679bf7f2b60e7. Both copied stdlib/ini.ltl parse and standalone `fn main() { let parts = split("alpha,beta", ",") print(parts) }` failed in generated Python. Builtin contract, current source version and duplicate status require verification. $10 advertised micro-bounty, not claimed or earned.
+
+### HIVE-001 follow-up / HIVE-002
+HIVE-001 duplicate: https://github.com/bad-antics/lateralus-lang/issues/1417. Additional bare starts_with and substr NameErrors reproduced. HIVE-002: user transpiled temporary INI module with prefixed string helpers and injected Python substr/index_of/keys/values compatibility functions. Input a=true, b="true", c="null" produced True, True, None, False, True (last two are b equality with string and bool). Quoted type coercion reproduced under compatibility shim; intended contract and unmodified supported runtime still require verification. No submission or earnings.
