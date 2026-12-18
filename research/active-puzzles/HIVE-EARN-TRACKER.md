@@ -85,3 +85,7 @@ Official https://make.fun/bounty/desk-spec-rego-20261211 reports $250 USDC Solan
 - HIVE nexus-v3 commit 577c2300f8b1a6177c7f0d509402a5541f51372a adds tools/bounty_screen.py, read-only GitHub issue screening using gh CLI. Flags claims, restrictions, assignments, crowded comments and PR search matches. Funding and AI policy remain unverified. Runtime tests pending; PR search heuristic can return unrelated matches.
 - New low-competition lead: https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765, $7 pool, 2 entries / 5 paid places per codingbounties.com on Dec 18. Rules and individual reward pending. Candidate for small algorithm benchmark, not confirmed earnings.
 - openbounty.ai explicitly mock payments only; exclude from earnings pipeline. No claims or payments.
+
+## Solver implementation — 2026-12-18
+
+HIVE commit 67a3a32f4d275b7085d1eaa478859c50c8a9de0f: tools/lights_out.py. Local Python exhaustive oracle verified 602 boards across 1x1, 1x3, 2x2, 2x3, 3x3; solvability, minimum press count and actual solution checked. Official competition page inaccessible; no entry, benchmark ranking or payment. Nullspace enumeration exponential in nullity; larger boards not validated. Standard rectangular orthogonal toggle rules assumed.
