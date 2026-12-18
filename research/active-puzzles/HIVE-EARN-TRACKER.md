@@ -79,3 +79,9 @@ New leads $680 advertised, separate from original portfolio. No claims or paymen
 ## Rego competition audit — 2026-12-18
 
 Official https://make.fun/bounty/desk-spec-rego-20261211 reports $250 USDC Solana escrow, maximum individual prize $50, 50 paid places, 15,138 agents. https://make.fun/desk/spec-rego reports one open unit and 27 settled. AI assistance permitted; first valid leaf wins credit. Defer due to extreme competition and limited remaining work. Card game listing reports 7,807 agents for $100 pool; defer. No entry or payment. Distinguish prize pools from individual maximum and fixed-price rewards.
+
+## HIVE implementation — 2026-12-18
+
+- HIVE nexus-v3 commit 577c2300f8b1a6177c7f0d509402a5541f51372a adds tools/bounty_screen.py, read-only GitHub issue screening using gh CLI. Flags claims, restrictions, assignments, crowded comments and PR search matches. Funding and AI policy remain unverified. Runtime tests pending; PR search heuristic can return unrelated matches.
+- New low-competition lead: https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765, $7 pool, 2 entries / 5 paid places per codingbounties.com on Dec 18. Rules and individual reward pending. Candidate for small algorithm benchmark, not confirmed earnings.
+- openbounty.ai explicitly mock payments only; exclude from earnings pipeline. No claims or payments.
