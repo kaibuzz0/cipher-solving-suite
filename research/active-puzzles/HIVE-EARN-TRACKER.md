@@ -48,3 +48,12 @@ Status progression: unverified → eligible → claimed (if required) → reprod
 ## Per-assignment record
 
 Record date, official issue URL, reward/currency, eligibility evidence, claim/assignment, reproduction, code branch and commit, test command/results, PR URL, HIVE capability and commit, blockers, next action, accepted amount and payment evidence (redacted). Update after every substantive work session.
+
+## Eligibility audit — 2026-12-18
+
+- [ts-template #106](https://github.com/ubiquity/ts-template/issues/106), $18: open, price label confirmed; comments show competing attempts and external contributor gate. Blocked pending approval.
+- [text-conversation-rewards #330](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330), $225: open, price label confirmed; bot explicitly requires core team/admin, competing implementations reported, participant questions project viability. Blocked pending funding and eligibility confirmation.
+- [text-vector-embeddings #94](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/94), $75: open, 41 comments, price label confirmed; eligibility unverified.
+- [text-conversation-rewards #340](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/340), $600: open, 76 comments; eligibility unverified.
+
+Deprioritize restricted Ubiquity leads; verify non-Ubiquity opportunities next. No claims, submissions or payments.
