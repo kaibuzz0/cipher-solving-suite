@@ -1,0 +1,48 @@
+diff --git a/swarms/utils/finite_float.py b/swarms/utils/finite_float.py
+index 01e8d7d..70927ee 100644
+--- a/swarms/utils/finite_float.py
++++ b/swarms/utils/finite_float.py
+@@ -14,7 +14,7 @@ def finite_float(value: Any) -> Optional[float]:
+     """
+     try:
+         number = float(value)
+-    except (TypeError, ValueError):
++    except (TypeError, ValueError, OverflowError):
+         return None
+ 
+     return number if math.isfinite(number) else None
+diff --git a/tests/utils/test_finite_float.py b/tests/utils/test_finite_float.py
+new file mode 100644
+index 0000000..f4ee967
+--- /dev/null
++++ b/tests/utils/test_finite_float.py
+@@ -0,0 +1,29 @@
++from typing import Any, Optional
++
++import pytest
++
++from swarms.utils.finite_float import finite_float
++
++
++@pytest.mark.parametrize(
++    "value, expected",
++    [
++        (10**400, None),
++        (-(10**400), None),
++        ("1e400", None),
++        (float("nan"), None),
++        (float("inf"), None),
++        (float("-inf"), None),
++        (None, None),
++        ("invalid", None),
++        ([], None),
++        (0, 0.0),
++        (42, 42.0),
++        ("0.25", 0.25),
++        (-3.5, -3.5),
++        (10**300, 1e300),
++    ],
++)
++def test_finite_float(value: Any, expected: Optional[float]) -> None:
++    """Reject unrepresentable numbers without changing valid conversions."""
++    assert finite_float(value) == expected
