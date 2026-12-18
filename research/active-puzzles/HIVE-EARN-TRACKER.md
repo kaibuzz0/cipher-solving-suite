@@ -123,3 +123,6 @@ User supplied successful Termux transpilation of hive003_fixed.ltl and execution
 
 ### HIVE-003 — Expanded regression evidence
 User executed both transpiled variants on Termux: baseline 4/18, candidate 12/18 equality comparisons passed; no previously passing equality case failed. Six targeted Boolean/null/whitespace cases improved; six reserved literal strings remain failing (overlap HIVE-002). Integer zero/one apparent passes are potentially false positives because Python bool compares equal to int. Strict type verification pending; do not count integer preservation as confirmed. Compatibility shims remain in use. No new submission or payment.
+
+### HIVE-003 — Strict verification and disposition
+User supplied strict Python runtime type/value matrix on transpiled Lateralus with compatibility shims. Baseline 4/18; V1 10/18. Six genuine improvements (two bool, null, three whitespace). Six reserved literal strings still fail; integers 0/1 originally become strings, V1 becomes bool False/True. Prior 12/18 equality score included two false positives. V1 not production-ready; no upstream PR or new bounty claim. Preserve evidence and park investigation pending eligibility clarification; prioritize other compensated work. Approved/received $0.
