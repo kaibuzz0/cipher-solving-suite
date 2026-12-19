@@ -287,3 +287,9 @@ PRs https://github.com/kyegomez/swarms/pull/4459 and https://github.com/kyegomez
 
 ### Submission reconciliation — 2026-12-18
 User GH CLI search confirms Swarms PRs #4452–4460 all closed (not merged) at 22:52:45–54 UTC. Closure reason unconfirmed; connector returned no issue comments for #4452/#4460. Suspend new Swarms submissions. Four open submissions: Lateralus #2342, Chain-Love #6873/#6874, ParaSpell #2848. Connector returned no issue comments for these four. Lifetime submitted 13; open 4; closed unmerged 9; open conditional reward $25.06–90.06 nominal USD including USDC; approved/received/expenses $0 recorded. HIVE-037 unassigned; NOFX #1575/#1576 already proposed by other contributors; no duplicate work.
+
+
+### HIVE-037/038 — Ubiquity local QA submissions (2026-12-19)
+- HIVE-037 (assigned retrospectively): Unicode attribution, revision 6ccab43, issue https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/689 submitted via user CLI. Baseline 5/7, corrected 7/7 using actual runtime dependencies with temporary type-import adaptations. Three regression tests staged; commit unverified. Reward unpriced.
+- HIVE-038: nested HTML comments, same revision, follow-up to #402/#411, issue https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/690 submitted via user CLI. Revised isolated candidate 11/11 plus 4/6 extended checks; table and multiline blockquote cases unresolved. No production integration or full Jest suite verified. Requested 50 UUSD, not advertised or approved. AI disclosed in both reports.
+- Lifetime submissions 15; last-known open 6, closed unmerged 9; prior conditional $25.06–90.06 nominal USD including USDC plus newly requested 50 UUSD (unconfirmed, separate). Approved/received/expenses $0 recorded. Next HIVE-039 prioritize advertised paid assignment.
