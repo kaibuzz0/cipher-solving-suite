@@ -265,3 +265,11 @@ HIVE-020 OKX example: official https://www.okx.com/docs-v5/en/ ticker fields las
 
 ### HIVE-020/021 — Upstream submissions independently verified (2026-12-18)
 PRs https://github.com/kyegomez/swarms/pull/4459 and https://github.com/kyegomez/swarms/pull/4460 independently retrieved; both kaibuzz0, open draft, mergeable, unmerged, heads 26fac4377f1fbdbf34c0b06d79ba58e9a203ba05 and bb8817653f414989922394f82e66d0be7399f47c respectively. Published diffs include regression tests; prior 16/16 targeted results not rerun in this verification. Twelve unique submissions recorded, $30–$95 plus 10.06 USDC conditional/base requests; HIVE-021 amount unconfirmed. No new approval, payment or expense recorded. HIVE-022 remains next.
+
+
+### HIVE-025 — ParaSpell deepEqual — 2026-12-18
+- Submitted: https://github.com/paraspell/xcm-tools/issues/2848 (OPEN, kaibuzz0; user-provided CLI confirmation).
+- Source f20b172; targeted equality 6/8 baseline, 8/8 corrected; adapted existing plus regression suite 25/25. Four new cases. Full upstream CI not run.
+- Local evidence ~/Hive-Earn/evidence/HIVE-025; AI disclosed. Candidate fix local only; await maintainer authorization.
+- Advertised report range $5–70 conditional; eligibility unconfirmed. Approved/received/expenses $0 for this assignment. Do not count as earned.
+- HIVE-026 asset equality candidate; amount validation held for possible duplicate #2000.
