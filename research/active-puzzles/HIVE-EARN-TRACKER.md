@@ -273,3 +273,13 @@ PRs https://github.com/kyegomez/swarms/pull/4459 and https://github.com/kyegomez
 - Local evidence ~/Hive-Earn/evidence/HIVE-025; AI disclosed. Candidate fix local only; await maintainer authorization.
 - Advertised report range $5–70 conditional; eligibility unconfirmed. Approved/received/expenses $0 for this assignment. Do not count as earned.
 - HIVE-026 asset equality candidate; amount validation held for possible duplicate #2000.
+
+
+### Batch screening HIVE-026–036 (2026-12-18)
+- HIVE-026: parked; location required, 701 registry assets, zero missing locations.
+- HIVE-027: rejected as overlapping #2000 / #2001 decimal validation.
+- HIVE-028: pending balance display review. HIVE-029: 6/6 extracted conversion tests passed. HIVE-030: 4/6 tests passed, negative BigInt precision loss reproduced; production unsigned location applicability unconfirmed. HIVE-031: incomplete. HIVE-032/033: parked, intended behavior or contract unclear.
+- HIVE-034: isolated serialization proof of concept baseline 4/6, candidate 6/6; 701 registry locations all parents/interior order; nested production applicability unconfirmed. Reviewed #2608 and #2278, no direct overlap; broader duplicate check incomplete. Local evidence ~/Hive-Earn/evidence/HIVE-034/. No production patch or submission.
+- HIVE-035: rejected; hardcoded localization explicitly covered by existing test. HIVE-036: held; padded hex intentional in existing tests, actual mismatch unverified.
+- ParaSpell further submissions held pending contributor eligibility (People Chain identity and registrar judgement). Next HIVE-037: prioritize alternate eligible sponsor.
+- No new submissions, approvals, receipts or expenses. Prior totals: 13 submissions, conditional $45.06–175.06, approved/received/expenses $0.
