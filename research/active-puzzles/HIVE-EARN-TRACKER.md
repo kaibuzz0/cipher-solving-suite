@@ -283,3 +283,7 @@ PRs https://github.com/kyegomez/swarms/pull/4459 and https://github.com/kyegomez
 - HIVE-035: rejected; hardcoded localization explicitly covered by existing test. HIVE-036: held; padded hex intentional in existing tests, actual mismatch unverified.
 - ParaSpell further submissions held pending contributor eligibility (People Chain identity and registrar judgement). Next HIVE-037: prioritize alternate eligible sponsor.
 - No new submissions, approvals, receipts or expenses. Prior totals: 13 submissions, conditional $45.06–175.06, approved/received/expenses $0.
+
+
+### Submission reconciliation — 2026-12-18
+User GH CLI search confirms Swarms PRs #4452–4460 all closed (not merged) at 22:52:45–54 UTC. Closure reason unconfirmed; connector returned no issue comments for #4452/#4460. Suspend new Swarms submissions. Four open submissions: Lateralus #2342, Chain-Love #6873/#6874, ParaSpell #2848. Connector returned no issue comments for these four. Lifetime submitted 13; open 4; closed unmerged 9; open conditional reward $25.06–90.06 nominal USD including USDC; approved/received/expenses $0 recorded. HIVE-037 unassigned; NOFX #1575/#1576 already proposed by other contributors; no duplicate work.
